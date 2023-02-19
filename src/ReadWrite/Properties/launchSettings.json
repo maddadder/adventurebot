@@ -1,8 +1,8 @@
 {
   "profiles": {
-    "src": {
+    "ReadWrite": {
       "commandName": "Project",
-      "commandLineArgs": "--port 7005",
+      "commandLineArgs": "--port 7006",
       "launchBrowser": false
     }
   }
