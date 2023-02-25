@@ -789,6 +789,10 @@
             "type": "string",
             "nullable": true
           },
+          "[REDACTED-kv_secret]": {
+            "type": "string",
+            "nullable": true
+          },
           "baseUri": {
             "type": "string",
             "nullable": true
